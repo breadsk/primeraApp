@@ -1,6 +1,8 @@
 package com.example.primerapp
 
 import android.os.Bundle
+import android.widget.Button
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -15,6 +17,11 @@ class MainActivity : AppCompatActivity() {
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
+        }
+        val button: Button=findViewById(R.id.MiBoton)
+
+        button.setOnClickListener {
+            Toast.makeText(this, "Has presionado el botón",Toast.LENGTH_SHORT).show()
         }
     }
 }
